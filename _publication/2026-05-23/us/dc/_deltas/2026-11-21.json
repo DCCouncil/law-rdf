@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "doc": "D.C. Code",
+      "path": "\u00a72-705",
+      "ptag": "section",
+      "cite": "\u00a7 2-705",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/dc/council/code/sections/2-705",
+      "doc_mpath": "D.C. Code|2|7|2-705|",
+      "lib_mpath": "DCCouncil/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "D.C. Code",
+      "path": "\u00a74-410.01",
+      "ptag": "section",
+      "cite": "\u00a7 4-410.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/dc/council/code/sections/4-410.01",
+      "doc_mpath": "D.C. Code|4|4|4-410.01|",
+      "lib_mpath": "DCCouncil/law-rdf|",
+      "reason": null
+    },
+    {
+      "doc": "D.C. Code",
+      "path": "\u00a742-1904.09",
+      "ptag": "section",
+      "cite": "\u00a7 42-1904.09",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/dc/council/code/sections/42-1904.09",
+      "doc_mpath": "D.C. Code|42|19|IV|42-1904.09|",
+      "lib_mpath": "DCCouncil/law-rdf|",
+      "reason": null
+    }
+  ],
+  "publication_name": "publication/2026-05-23",
+  "codified_date": "2026-11-21"
+}
