@@ -1,0 +1,19 @@
+{
+  "data": [
+    {
+      "doc": "D.C. Code",
+      "path": "44|4|II",
+      "ptag": "container",
+      "cite": "subchapter II of Chapter 4 of Title 44",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/dc/council/code/titles/44/chapters/4/subchapters/II",
+      "doc_mpath": "D.C. Code|44|4|II|",
+      "lib_mpath": "DCCouncil/law-rdf|",
+      "reason": null
+    }
+  ],
+  "publication_name": "publication/2026-05-23",
+  "codified_date": "2026-12-03"
+}
